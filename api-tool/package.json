@@ -1,0 +1,17 @@
+{
+  "name": "api-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ứng dụng API Client nội bộ (Node.js + React + SQLite)",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "gen:key": "npm --prefix backend run gen:key",
+    "seed:admin": "npm --prefix backend run seed:admin",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "mock:sakura": "npm --prefix backend run mock:sakura",
+    "test": "npm --prefix backend test"
+  }
+}

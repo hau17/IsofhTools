@@ -1,0 +1,33 @@
+{
+  "name": "api-tool-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend cho ứng dụng API Client nội bộ (Express + SQLite)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed:admin": "node src/database/seed-admin.js",
+    "gen:key": "node src/database/generate-key.js",
+    "mock:sakura": "node scripts/mock-sakura.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\""
+  },
+  "dependencies": {
+    "argon2": "^0.45.2",
+    "axios": "^1.21.1",
+    "better-sqlite3": "^13.2.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "ipaddr.js": "^2.5.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
